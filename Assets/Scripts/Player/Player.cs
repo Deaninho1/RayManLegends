@@ -54,13 +54,29 @@ public class Movement : MonoBehaviour
             SpriteHolder.transform.up = Vector2.up;
             rb.linearVelocity = Vector2.Lerp(rb.linearVelocity, new Vector2(MoveInput*MoveSpeed, rb.linearVelocity.y), (Acceleration*0.5f*Time.deltaTime*60)*math.abs(MoveInput));
         }
-        if (MoveInput > 0)
+        if (MoveInput != 0)
         {
-            LastMoveDirection = 1;
+            if (MoveInput > 0)
+            {
+                LastMoveDirection = 1;
+            }
+            else
+            {
+                LastMoveDirection = -1;
+            }
         }
-        else
+
+        if (Input.GetKeyDown(KeyCode.E))
         {
-            LastMoveDirection = -1;
+            Collider2D EnemyHit = Physics2D.OverlapCircle(transform.position+new Vector3(LastMoveDirection*0.5f,0,0), 0.75f, 1 << 6);
+            if (EnemyHit != null)
+            {
+                if (EnemyHit.GetComponent<DefaultEnemy>() != null)
+                {
+                    EnemyHit.GetComponent<DefaultEnemy>().PlayerHit();
+                }
+            }
+            //attack animation
         }
         SpriteHolder.transform.localScale = new Vector3(LastMoveDirection,1,1);
         camera.transform.position = Vector3.Lerp(camera.transform.position, transform.position + new Vector3(0,0,-10), 0.1f*Time.deltaTime*60);
