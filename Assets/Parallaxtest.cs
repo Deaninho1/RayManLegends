@@ -11,11 +11,16 @@ public class Parallaxtest : MonoBehaviour
     [SerializeField] float maxXDelta = LARGE_NUMBER;
     [SerializeField] float minYDelta = -LARGE_NUMBER;
     [SerializeField] float maxYDelta = LARGE_NUMBER;
+    [SerializeField] float minZDelta = -LARGE_NUMBER;
+    [SerializeField] float maxZDelta = LARGE_NUMBER;
+
 
     public float minX;
     public float maxX;
     public float minY;
     public float maxY;
+    public float minZ;
+    public float maxZ;
 
     private Vector3 startingPosition;
     private Transform mainCamera;
@@ -31,9 +36,11 @@ public class Parallaxtest : MonoBehaviour
         maxX = maxXDelta + startingPosition.x;
         minY = minYDelta + startingPosition.y;
         maxY = maxYDelta + startingPosition.y;
+        minZ = minZDelta + startingPosition.z;
+        maxZ = maxZDelta + startingPosition.z;
     }
 
-
+    
     void Update()
     {
         var inverseOfDistance = 1f / perceivedDistance;
