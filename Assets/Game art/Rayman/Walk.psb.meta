@@ -1,0 +1,688 @@
+fileFormatVersion: 2
+guid: 63f9e93205a546c4e96bae3461d6bd82
+ScriptedImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 2
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 11500000, guid: b2a9591990af98743ba3ff7cf1000886, type: 3}
+  textureImporterSettings:
+    alphaSource: 1
+    mipMapMode: 0
+    enableMipMap: 1
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+    convertToNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+    swizzle: 50462976
+    isReadable: 0
+    streamingMipmaps: 0
+    streamingMipmapsPriority: 0
+    vTOnly: 0
+    ignoreMipmapLimit: 0
+    nPOTScale: 1
+    sRGBTexture: 1
+    spriteMode: 2
+    spriteExtrude: 1
+    spriteMeshType: 1
+    alignment: 0
+    spritePivot: {x: 0.5, y: 0.5}
+    spritePixelsToUnits: 100
+    spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+    spriteGenerateFallbackPhysicsShape: 0
+    generateCubemap: 6
+    cubemapConvolution: 0
+    seamlessCubemap: 0
+    alphaIsTransparency: 1
+    spriteTessellationMethod: 0
+    spriteTessellationDetail: -1
+    spriteGeometrySubdivision: 0
+    textureType: 8
+    textureShape: 1
+    singleChannelComponent: 0
+    flipbookRows: 0
+    flipbookColumns: 0
+    ignorePngGamma: 0
+    cookieMode: 0
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 0
+    wrapV: 0
+    wrapW: 0
+    normalMap: 0
+    textureFormat: 0
+    maxTextureSize: 0
+    lightmap: 0
+    compressionQuality: 0
+    linearTexture: 0
+    grayScaleToAlpha: 0
+    rGBM: 0
+    cubemapConvolutionSteps: 0
+    cubemapConvolutionExponent: 0
+    maxTextureSizeSet: 0
+    compressionQualitySet: 0
+    textureFormatSet: 0
+    applyGammaDecoding: 0
+  singleSpriteImportData:
+  - name: 
+    originalName: 
+    pivot: {x: 0, y: 0}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 0
+      y: 0
+      width: 0
+      height: 0
+    spriteID: 8736a35e9fbfcdd4bbf6d0285f0f7f42
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 0, y: 0}
+    spritePosition: {x: 0, y: 0}
+  multiSpriteImportData: []
+  layeredSpriteImportData:
+  - name: hand back
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 316
+      y: 173
+      width: 154
+      height: 144
+    spriteID: d1e5dcf0574a2434f96ad0df789b18c4
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 316, y: 173}
+    spritePosition: {x: 437, y: 389}
+  - name: string 2 colour
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 478
+      y: 173
+      width: 42
+      height: 101
+    spriteID: b17b2e616aecdd448af9e680735020ef
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 478, y: 173}
+    spritePosition: {x: 307, y: 313}
+  - name: string colour
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 277
+      y: 378
+      width: 30
+      height: 101
+    spriteID: eb729144772692944a4b87278e09b648
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 277, y: 378}
+    spritePosition: {x: 291, y: 311}
+  - name: hoodie front colour
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 846
+      y: 325
+      width: 155
+      height: 79
+    spriteID: 77cc385e1e5a64d43adf766e97bf22a4
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 846, y: 325}
+    spritePosition: {x: 195, y: 382}
+  - name: hoodie main colour
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 4
+      y: 369
+      width: 156
+      height: 89
+    spriteID: 70f5d936f2625e74c86b02db0ad41d82
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 4, y: 369}
+    spritePosition: {x: 189, y: 391}
+  - name: torso colour
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 170
+      y: 173
+      width: 138
+      height: 197
+    spriteID: 54e9b95543126e14b9346527790dc0e8
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 170, y: 173}
+    spritePosition: {x: 225, y: 244}
+  - name: hoodie back colour
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 925
+      y: 412
+      width: 78
+      height: 59
+    spriteID: 5aa7cea6879a70f4c97b6d903db75f7e
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 925, y: 412}
+    spritePosition: {x: 191, y: 374}
+  - name: front foot
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 4
+      y: 173
+      width: 158
+      height: 188
+    spriteID: 705d12c542a53dd41884a05eb214303e
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 4, y: 173}
+    spritePosition: {x: 35, y: 22}
+  - name: back foot
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 316
+      y: 325
+      width: 133
+      height: 165
+    spriteID: 6d3499ad4cd4ca948b80196700da6699
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 316, y: 325}
+    spritePosition: {x: 471, y: 146}
+  - name: eyes colour
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 846
+      y: 412
+      width: 71
+      height: 82
+    spriteID: 668c878e5a369ea4c94c36f7e083a0a9
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 846, y: 412}
+    spritePosition: {x: 188, y: 556}
+  - name: hair front colour
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 734
+      y: 325
+      width: 104
+      height: 154
+    spriteID: 25b55b1a37a1e7f47ba88476b96a395c
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 734, y: 325}
+    spritePosition: {x: 126, y: 553}
+  - name: hair back colour
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 610
+      y: 325
+      width: 116
+      height: 140
+    spriteID: 40d3eec0c061682469f8b67a86ebe44e
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 610, y: 325}
+    spritePosition: {x: 148, y: 563}
+  - name: mouth colour
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 170
+      y: 378
+      width: 99
+      height: 78
+    spriteID: ae238b652010ff14dabae71cd1ac96db
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 170, y: 378}
+    spritePosition: {x: 193, y: 479}
+  - name: head colour
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 4
+      y: 4
+      width: 200
+      height: 161
+    spriteID: 814ff04694dffda4fac618c2018b260e
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 4, y: 4}
+    spritePosition: {x: 164, y: 507}
+  - name: hand inside colour
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 457
+      y: 325
+      width: 145
+      height: 146
+    spriteID: 62f360d972349064da37775990293101
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 457, y: 325}
+    spritePosition: {x: 22, y: 290}
+  spriteImportData: []
+  rigSpriteImportData: []
+  sharedRigSpriteImportData: []
+  mosaicSpriteImportData: []
+  sharedRigCharacterData:
+    bones: []
+    parts: []
+    dimension: {x: 0, y: 0}
+    characterGroups: []
+    pivot: {x: 0, y: 0}
+    boneReadOnly: 0
+  characterData:
+    bones: []
+    parts: []
+    dimension: {x: 0, y: 0}
+    characterGroups: []
+    pivot: {x: 0, y: 0}
+    boneReadOnly: 0
+  platformSettings: []
+  mosaicLayers: 1
+  characterMode: 1
+  documentPivot: {x: 0, y: 0}
+  documentAlignment: 7
+  importHiddenLayers: 0
+  layerMappingOption: 2
+  generatePhysicsShape: 0
+  paperDollMode: 0
+  keepDupilcateSpriteName: 1
+  generateTileAssets: 0
+  tilePaletteCellLayout: 0
+  tilePaletteHexagonLayout: 0
+  tilePaletteCellSize: {x: 1, y: 1, z: 0}
+  tilePaletteCellSizing: 0
+  transparencySortMode: 0
+  transparencySortAxis: {x: 0, y: 0, z: 1}
+  tileTemplate: {instanceID: 0}
+  padding: 4
+  spriteSizeExpand: 0
+  skeletonAssetReferenceID: 
+  pipeline: {instanceID: 0}
+  pipelineVersion: 
+  spriteCategoryList:
+    categories: []
+  spritePackingTag: 
+  resliceFromLayer: 0
+  pSDLayerImportSetting: []
+  psdLayers:
+  - name: walk
+    spriteName: 
+    isGroup: 1
+    parentIndex: -1
+    spriteID: 675bd24ed4497c34fbea53ecf55803ac
+    layerID: 47
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: hand back
+    spriteName: hand back
+    isGroup: 0
+    parentIndex: 0
+    spriteID: d1e5dcf0574a2434f96ad0df789b18c4
+    layerID: 46
+    mosaicPosition: {x: 316, y: 173}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: torso
+    spriteName: 
+    isGroup: 1
+    parentIndex: 0
+    spriteID: 58226d52d7320374e8ba54c03acbeee9
+    layerID: 42
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: string 2 colour
+    spriteName: string 2 colour
+    isGroup: 0
+    parentIndex: 2
+    spriteID: b17b2e616aecdd448af9e680735020ef
+    layerID: 40
+    mosaicPosition: {x: 478, y: 173}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: string colour
+    spriteName: string colour
+    isGroup: 0
+    parentIndex: 2
+    spriteID: eb729144772692944a4b87278e09b648
+    layerID: 38
+    mosaicPosition: {x: 277, y: 378}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: hoodie front colour
+    spriteName: hoodie front colour
+    isGroup: 0
+    parentIndex: 2
+    spriteID: 77cc385e1e5a64d43adf766e97bf22a4
+    layerID: 36
+    mosaicPosition: {x: 846, y: 325}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: hoodie main colour
+    spriteName: hoodie main colour
+    isGroup: 0
+    parentIndex: 2
+    spriteID: 70f5d936f2625e74c86b02db0ad41d82
+    layerID: 34
+    mosaicPosition: {x: 4, y: 369}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: torso colour
+    spriteName: torso colour
+    isGroup: 0
+    parentIndex: 2
+    spriteID: 54e9b95543126e14b9346527790dc0e8
+    layerID: 32
+    mosaicPosition: {x: 170, y: 173}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: hoodie back colour
+    spriteName: hoodie back colour
+    isGroup: 0
+    parentIndex: 2
+    spriteID: 5aa7cea6879a70f4c97b6d903db75f7e
+    layerID: 30
+    mosaicPosition: {x: 925, y: 412}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: feet
+    spriteName: 
+    isGroup: 1
+    parentIndex: 0
+    spriteID: dd1a6a38ae78a9f40a2410926d025da7
+    layerID: 28
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: front foot
+    spriteName: front foot
+    isGroup: 0
+    parentIndex: 9
+    spriteID: 705d12c542a53dd41884a05eb214303e
+    layerID: 27
+    mosaicPosition: {x: 4, y: 173}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: back foot
+    spriteName: back foot
+    isGroup: 0
+    parentIndex: 9
+    spriteID: 6d3499ad4cd4ca948b80196700da6699
+    layerID: 23
+    mosaicPosition: {x: 316, y: 325}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: head
+    spriteName: 
+    isGroup: 1
+    parentIndex: 0
+    spriteID: 588d27122e9d5444bbaf6a5a7c0e7346
+    layerID: 18
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: eyes colour
+    spriteName: eyes colour
+    isGroup: 0
+    parentIndex: 12
+    spriteID: 668c878e5a369ea4c94c36f7e083a0a9
+    layerID: 16
+    mosaicPosition: {x: 846, y: 412}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: hair front colour
+    spriteName: hair front colour
+    isGroup: 0
+    parentIndex: 12
+    spriteID: 25b55b1a37a1e7f47ba88476b96a395c
+    layerID: 14
+    mosaicPosition: {x: 734, y: 325}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: hair back colour
+    spriteName: hair back colour
+    isGroup: 0
+    parentIndex: 12
+    spriteID: 40d3eec0c061682469f8b67a86ebe44e
+    layerID: 12
+    mosaicPosition: {x: 610, y: 325}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: mouth colour
+    spriteName: mouth colour
+    isGroup: 0
+    parentIndex: 12
+    spriteID: ae238b652010ff14dabae71cd1ac96db
+    layerID: 10
+    mosaicPosition: {x: 170, y: 378}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: head colour
+    spriteName: head colour
+    isGroup: 0
+    parentIndex: 12
+    spriteID: 814ff04694dffda4fac618c2018b260e
+    layerID: 8
+    mosaicPosition: {x: 4, y: 4}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: hand inside
+    spriteName: 
+    isGroup: 1
+    parentIndex: 0
+    spriteID: d47bc5481fe3a3049a2913704e4b5c18
+    layerID: 6
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: hand inside colour
+    spriteName: hand inside colour
+    isGroup: 0
+    parentIndex: 18
+    spriteID: 62f360d972349064da37775990293101
+    layerID: 4
+    mosaicPosition: {x: 457, y: 325}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  mosaicPSDLayers: []
+  rigPSDLayers: []
+  sharedRigPSDLayers: []
+  importFileNodeState: 1
+  platformSettingsDirtyTick: 0
+  spriteSizeExpandChanged: 0
+  generateGOHierarchy: 0
+  textureAssetName: 
+  prefabAssetName: 
+  spriteLibAssetName: 
+  skeletonAssetName: 
+  secondarySpriteTextures: []
