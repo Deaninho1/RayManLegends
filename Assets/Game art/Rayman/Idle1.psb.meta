@@ -113,9 +113,9 @@ ScriptedImporter:
     spriteBone:
     - name: ThumbF
       guid: 7ae7abab4496fac4ea45c62d21a4b56e
-      position: {x: 8.590424, y: 60.703125, z: 0}
-      rotation: {x: 0, y: 0, z: 0.3520878, w: -0.935967}
-      length: 62.22245
+      position: {x: 8.590469, y: 60.703125, z: 0}
+      rotation: {x: 0, y: 0, z: 0.35208774, w: -0.935967}
+      length: 62.222466
       parentId: -1
       color:
         serializedVersion: 2
@@ -452,9 +452,9 @@ ScriptedImporter:
     spriteBone:
     - name: HandF
       guid: 3829ee5113d76ae41be844e6f1ba9258
-      position: {x: 22.641296, y: 121.10646, z: 0}
-      rotation: {x: 0, y: 0, z: 0.624134, w: -0.7813174}
-      length: 103.987854
+      position: {x: 22.641357, y: 121.106445, z: 0}
+      rotation: {x: 0, y: 0, z: 0.62413394, w: -0.7813175}
+      length: 103.98786
       parentId: -1
       color:
         serializedVersion: 2
@@ -978,16 +978,16 @@ ScriptedImporter:
     spriteBone:
     - name: HeelF
       guid: bfefec52e06f6a9428385719c7555be4
-      position: {x: 15.660122, y: 26.68451, z: 0}
+      position: {x: 15.66013, y: 26.68451, z: 0}
       rotation: {x: 0, y: 0, z: -0.013469517, w: -0.99990934}
-      length: 56.85596
+      length: 56.85597
       parentId: -1
       color:
         serializedVersion: 2
         rgba: 4294901888
     - name: ToeF
       guid: c153c9e230546fd42b00454e34c01bda
-      position: {x: 56.85596, y: 0.000017942151, z: 0}
+      position: {x: 56.85597, y: 0.00001753113, z: 0}
       rotation: {x: 0, y: 0, z: -0.013469938, w: 0.99990934}
       length: 53.09165
       parentId: 0
@@ -1379,8 +1379,8 @@ ScriptedImporter:
     spriteBone:
     - name: ToeB
       guid: 62bcdc25c92ef97419b28811b13ff5fe
-      position: {x: 66.19661, y: 0.000016062322, z: 0}
-      rotation: {x: 0, y: 0, z: 0.0014023732, w: 0.99999905}
+      position: {x: 66.1966, y: -0.0000051709353, z: 0}
+      rotation: {x: 0, y: 0, z: 0.0014023313, w: 0.99999905}
       length: 83.025795
       parentId: 1
       color:
@@ -1388,9 +1388,9 @@ ScriptedImporter:
         rgba: 4294967040
     - name: HeelB
       guid: bca3d8cd004f03240a138646ca603521
-      position: {x: 14.305389, y: 25.442749, z: 0}
-      rotation: {x: 0, y: 0, z: 0.0014120666, w: -0.99999905}
-      length: 66.19662
+      position: {x: 14.305405, y: 25.442764, z: 0}
+      rotation: {x: 0, y: 0, z: 0.0014119404, w: -0.99999905}
+      length: 66.1966
       parentId: -1
       color:
         serializedVersion: 2
@@ -6921,7 +6921,7 @@ ScriptedImporter:
     - name: ThumbB
       guid: 8da4b8e29b5149b48a8f02ffd9358ff9
       position: {x: 14.754852, y: 30.383728, z: 0}
-      rotation: {x: 0, y: 0, z: -0.06526323, w: 0.9978681}
+      rotation: {x: 0, y: 0, z: -0.06526318, w: 0.99786806}
       length: 64.01705
       parentId: -1
       color:
@@ -7828,26 +7828,26 @@ ScriptedImporter:
         rgba: 4294901888
     - name: ArmUF
       guid: f3795f78a54edc844a7fe1099164e528
-      position: {x: 54.689217, y: 32.945023, z: 0}
-      rotation: {x: 0, y: -0, z: 0.9914092, w: 0.13079713}
+      position: {x: 251.50049, y: -37.80595, z: 0}
+      rotation: {x: 0, y: 0, z: 0.892993, w: 0.45007077}
       length: 65.24167
-      parentId: 1
+      parentId: 26
       color:
         serializedVersion: 2
         rgba: 4286513407
     - name: ArmLF
       guid: 363b58ededa3e0342bccf219921f8ea1
       position: {x: 65.24167, y: 0.000010198801, z: 0}
-      rotation: {x: 0, y: 0, z: 0.6982063, w: 0.7158966}
-      length: 43.538803
+      rotation: {x: 0, y: 0, z: 0.6982065, w: 0.7158964}
+      length: 43.538795
       parentId: 11
       color:
         serializedVersion: 2
         rgba: 4278255615
     - name: HandF
       guid: 3829ee5113d76ae41be844e6f1ba9258
-      position: {x: 43.538795, y: 0.0000032501375, z: 0}
-      rotation: {x: 0, y: 0, z: -0.19811119, w: 0.98017955}
+      position: {x: 43.538807, y: 0.00000756393, z: 0}
+      rotation: {x: 0, y: 0, z: -0.19811137, w: 0.98017955}
       length: 103.98784
       parentId: 12
       color:
@@ -7864,10 +7864,10 @@ ScriptedImporter:
         rgba: 4294967040
     - name: ArmUB
       guid: 29a467575a2ff9740a34dc02715f0aed
-      position: {x: 65.70584, y: -27.714537, z: 0}
-      rotation: {x: 0, y: -0, z: -0.96956253, w: 0.24484397}
+      position: {x: 222.39383, y: -92.15437, z: 0}
+      rotation: {x: 0, y: 0, z: -0.996103, w: -0.088198066}
       length: 42.969807
-      parentId: 1
+      parentId: 26
       color:
         serializedVersion: 2
         rgba: 4294901760
@@ -7883,7 +7883,7 @@ ScriptedImporter:
     - name: HandB
       guid: ee2367f19bb644445a508ab9ca6f09ce
       position: {x: 22.912422, y: 0.000005590987, z: 0}
-      rotation: {x: 0, y: 0, z: -0.06708164, w: 0.9977475}
+      rotation: {x: 0, y: 0, z: -0.06708166, w: 0.9977475}
       length: 108.18415
       parentId: 16
       color:
@@ -7911,24 +7911,24 @@ ScriptedImporter:
       guid: a208af5ab4101b34ca3319a9d4032e05
       position: {x: 63.93531, y: 73.076416, z: 0}
       rotation: {x: 0, y: -0, z: 0.9042436, w: 0.42701706}
-      length: 81.712975
+      length: 81.71297
       parentId: 26
       color:
         serializedVersion: 2
         rgba: 4294934528
     - name: HeelF
       guid: bfefec52e06f6a9428385719c7555be4
-      position: {x: 81.712975, y: -0.000007694569, z: 0}
+      position: {x: 81.71297, y: -0.000008165802, z: 0}
       rotation: {x: 0, y: -0, z: 0.9442463, w: 0.32924008}
-      length: 56.85594
+      length: 56.85595
       parentId: 20
       color:
         serializedVersion: 2
         rgba: 4294901888
     - name: ToeF
       guid: c153c9e230546fd42b00454e34c01bda
-      position: {x: 56.855946, y: -0.0000048210586, z: 0}
-      rotation: {x: 0, y: 0, z: -0.0134699205, w: 0.99990934}
+      position: {x: 56.855953, y: -0.0000052348496, z: 0}
+      rotation: {x: 0, y: 0, z: -0.013469915, w: 0.9999093}
       length: 53.091637
       parentId: 21
       color:
@@ -7937,25 +7937,25 @@ ScriptedImporter:
     - name: AnkleB
       guid: 24edcd2a0d5efd447a5617da7d7e7053
       position: {x: 53.25506, y: -96.82127, z: 0}
-      rotation: {x: 0, y: -0, z: 0.8845865, w: 0.46637625}
-      length: 78.02097
+      rotation: {x: 0, y: -0, z: 0.8845866, w: 0.466376}
+      length: 78.021
       parentId: 26
       color:
         serializedVersion: 2
         rgba: 4278223103
     - name: HeelB
       guid: bca3d8cd004f03240a138646ca603521
-      position: {x: 78.02099, y: 0.0000037355392, z: 0}
-      rotation: {x: 0, y: -0, z: 0.95343095, w: 0.30161133}
-      length: 66.19661
+      position: {x: 78.02098, y: -0.00003151326, z: 0}
+      rotation: {x: 0, y: -0, z: 0.95343095, w: 0.30161145}
+      length: 66.196594
       parentId: 23
       color:
         serializedVersion: 2
         rgba: 4278255360
     - name: ToeB
       guid: 62bcdc25c92ef97419b28811b13ff5fe
-      position: {x: 66.19661, y: 0.000008271026, z: 0}
-      rotation: {x: 0, y: 0, z: 0.001402415, w: 0.99999905}
+      position: {x: 66.19659, y: -0.000012827762, z: 0}
+      rotation: {x: 0, y: 0, z: 0.0014022938, w: 0.99999905}
       length: 83.02579
       parentId: 24
       color:
