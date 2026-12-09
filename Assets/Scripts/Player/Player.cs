@@ -74,6 +74,7 @@ public class Movement : MonoBehaviour
                 if (EnemyHit.GetComponent<DefaultEnemy>() != null)
                 {
                     EnemyHit.GetComponent<DefaultEnemy>().PlayerHit();
+                    Debug.Log("connected");
                 }
             }
             //attack animation
