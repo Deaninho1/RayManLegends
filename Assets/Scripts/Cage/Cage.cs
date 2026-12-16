@@ -5,6 +5,7 @@ public class Cage : MonoBehaviour
     [SerializeField] private Transform[] waypoints;
     private float speed = 3f;
     private int currentWayPoint;
+    [SerializeField] ParticleSystem[] ps;
     void Start()
     {
 
@@ -27,6 +28,11 @@ public class Cage : MonoBehaviour
         {
             currentWayPoint = 0;
         } 
+    }
+
+    public void CageBreak()
+    {
+        Destroy(transform.parent.gameObject);
     }
 
 }

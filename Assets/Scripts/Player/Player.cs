@@ -76,6 +76,11 @@ public class Movement : MonoBehaviour
                     EnemyHit.GetComponent<DefaultEnemy>().PlayerHit();
                     Debug.Log("connected");
                 }
+                if(EnemyHit.GetComponent<Cage>() != null)
+                {
+                    EnemyHit.GetComponent<Cage>().CageBreak();
+                    Debug.Log("BOOOM");
+                }
             }
             //attack animation
         }
